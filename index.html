@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Магазин мебели</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Шапка сайта с двумя кнопками -->
+    <header class="header">
+        <div class="container header__container">
+            <div class="header__left">
+                <span class="header__title">Интерьер.</span>
+            </div>
+            <div class="header__right">
+                <a href="#" class="header__btn">Каталог</a>
+                <a href="#" class="header__btn">Корзина</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Главный контент страницы -->
+    <main>
+        <!-- Hero-секция -->
+        <section class="hero">
+            <div class="hero__container">
+                <h1 class="hero__title">Всё, чего <br>заслуживает ваш дом</h1>
+                <h2 class="hero__subtitle">Наша мебель — ваше отражение</h2>
+                <a href="#catalog" class="hero__btn">Перейти в каталог</a>
+            </div>
+        </section>
+
+        <!-- Секция с товарами (Каталог) -->
+        <section class="catalog"
+id="catalog">
+             <div class="container">
+                <h2 class="catalog__title">Каталог товаров</h2>
+                <div class="catalog__grid">
+                    <!-- Карточка товара 1: TATRAN -->
+                    <div class="product-card">
+                        <img src="images/татран.jpg" alt="Кровать TATRAN" class="product-card__image">
+                        <h3 class="product-card__title">Кровать TATRAN</h3>
+                        <p class="product-card__description">Основание из полированной нержавеющей стали, придает
+                            оригинальный парящий эффект.</p>
+                        <p class="product-card__price">120 000 руб.</p>
+                    </div>
+                    <!-- Карточка товара 2: VILORA -->
+                    <div class="product-card">
+                        <img src="images/вилора.jpg" alt="Кресло VILORA" class="product-card__image">
+                        <h3 class="product-card__title">Кресло VILORA</h3>
+                        <p class="product-card__description">Мягкое и уютное, аккуратное и стильное. Упругие покрытия
+                            сидений и приятная на ощупь ткань.</p>
+                        <p class="product-card__price">21 000 руб.</p>
+                    </div>
+                    <!-- Карточка товара 3: MENU -->
+                    <div class="product-card">
+                        <img src="images/меню.jpg" alt="Стол MENU" class="product-card__image">
+                        <h3 class="product-card__title">Стол MENU</h3>
+                        <p class="product-card__description">Для того чтобы различать было приятно, необходимо правильно
+                            обеденный стол.</p>
+                        <p class="product-card__price">34 000 руб.</p>
+                    </div>
+                    <!-- Карточка товара 4: ASKESTA -->
+                    <div class="product-card">
+                        <img src="images/аскеста.jpg" alt="Кресло ASKESTA" class="product-card__image">
+                        <h3 class="product-card__title">Кресло ASKESTA</h3>
+                        <p class="product-card__description">Высокопластичный пенополиуретан в основании кресла надежно
+                            и долговечно.</p>
+                        <p class="product-card__price">68 000 руб.</p>
+                    </div>
+                    <!-- Карточка товара 5: NORMAN -->
+                    <div class="product-card">
+                        <img src="images/норман.jpg" alt="Стол NORMAN" class="product-card__image">
+                        <h3 class="product-card__title">Стол NORMAN</h3>
+                        <p class="product-card__description">Прекрасно переносит солнечные лучи, перепады влажности и
+                            любые осадки.</p>
+                        <p class="product-card__price">40 000 руб.</p>
+                    </div>
+                    <!-- Карточка товара 6: NASTAN -->
+                    <div class="product-card">
+                        <img src="images/настан.jpg" alt="Диван NASTAN" class="product-card__image">
+                        <h3 class="product-card__title">Диван NASTAN</h3>
+                        <p class="product-card__description">Модель отличается простотой линий и форм, отсутствием
+                            браслетов декора.</p>
+                        <p class="product-card__price">80 000 руб.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал сайта (Footer) -->
+    <footer class="footer">
+        <div class="container footer__container">
+            <p class="footer__text">Сайт был сверстан ZLATAAAAAAA</p>
+        </div>
+    </footer>
+</body>
+
+</html>
